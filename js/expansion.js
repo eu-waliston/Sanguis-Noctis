@@ -84,7 +84,7 @@ setText('#linhagens .card small',d.houses.slice(0,7));setText('#linhagens .card 
 setText('#rituais li',d.rituals);setText('#pacto p',[d.pact]);setText('#alvorada p',[d.dawn]);setText('footer',[d.footer]);
 var navLabels=lang==='en'?['Crypt','Legend','Bestiary','Lineages','Rituals','Pact','Dawn','Gallery of shadows','Carpathian archive']:['Criptă','Legendă','Bestiar','Descendențe','Ritualuri','Legământ','Zori','Galeria umbrelor','Arhiva Carpaților'];
 $('nav a').forEach(function(a,i){if(navLabels[i])a.textContent=navLabels[i]});
-var pact=$('#pact');if(pact)pact.textContent=lang==='en'?'Seal the pact':'Pecetluiește legământul';setText('#alvorada .btn',[lang==='en'?'Return to darkness':'Întoarce-te în întuneric']);setText('#galeria .noctis-card h3',(houseNames[lang]||[]).concat([]));
+var pact=$('#pact');if(pact)pact.textContent=lang==='en'?'Seal the pact':'Pecetluiește legământul';setText('#alvorada .btn',[lang==='en'?'Return to darkness':'Întoarce-te în întuneric']);setText('#linhagens .card h3',houseNames[lang]);var galleryNames=['Strigoi','Moroi','Vârcolac','Nosferatu'].concat(houseNames[lang]||houses);setText('#galeria .noctis-card h3',galleryNames);setText('#galeria .noctis-card p',new Array(11).fill(lang==='en'?'Original vector portrait from the Sanguis Noctis universe.':'Portret vectorial original din universul Sanguis Noctis.'));
 }
 $('#language').addEventListener('change',function(e){lang=e.target.value;document.documentElement.lang=lang==='pt'?'pt-BR':lang;$('#open-settings').textContent='⚙ '+tr('settings');$('#open-character').textContent='✦ '+tr('character');$('#open-story').textContent='✧ '+tr('story');$('#galeria h2').textContent=tr('gallery');$('#arquivo h2').textContent=tr('lore');applyLanguage()});
 
