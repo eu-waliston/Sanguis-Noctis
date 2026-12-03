@@ -18,7 +18,6 @@ Escuro, macabro e belo, com sangue, névoa, relâmpagos e uma alvorada no final.
 ![CSS3](https://img.shields.io/badge/CSS3-4a0509?style=for-the-badge&logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-e0141f?style=for-the-badge&logo=javascript&logoColor=white)
 ![Zero dependências](https://img.shields.io/badge/depend%C3%AAncias-zero-050304?style=for-the-badge)
-![Arquivo único](https://img.shields.io/badge/arquivo-%C3%BAnico-9b0a14?style=for-the-badge)
 ![Licença MIT](https://img.shields.io/badge/licen%C3%A7a-MIT-4a0509?style=for-the-badge)
 
 **[🦇 Ver demonstração](https://sanguis-noctis.vercel.app/)** · **[🕯️ Reportar um bug](../../issues)** · **[🗡️ Contribuir](#-contribuindo)**
@@ -29,7 +28,7 @@ Escuro, macabro e belo, com sangue, névoa, relâmpagos e uma alvorada no final.
 
 ## 🕯️ Sobre
 
-**Sanguis Noctis** (“Sangue da Noite”) é uma landing page de página única que mergulha na tradição vampírica da Transilvânia: strigoi, moroi, o castelo no penhasco e a lua rubra. Tudo foi feito **só com HTML, CSS e JavaScript puro**, em um único arquivo, sem frameworks, sem build e sem imagens externas. Todo o visual é desenhado em código (CSS, SVG e canvas).
+**Sanguis Noctis** (“Sangue da Noite”) é uma landing page de página única que mergulha na tradição vampírica da Transilvânia: strigoi, moroi, o castelo no penhasco e a lua rubra. Tudo foi feito **só com HTML, CSS e JavaScript puro**, em arquivos organizados por responsabilidade, sem frameworks, sem build e sem imagens externas. Todo o visual é desenhado em código (CSS, SVG e canvas).
 
 > Objetivo de design: o mais obscuro e macabro possível, sem perder o charme e a beleza.
 
@@ -99,8 +98,8 @@ flowchart LR
 Não precisa instalar nada.
 
 ```bash
-git clone https://github.com/SEU-USUARIO/sanguis-noctis.git
-cd sanguis-noctis
+git clone https://github.com/eu-waliston/Sanguis-Noctis.git
+cd Sanguis-Noctis
 # abra o index.html no navegador, ou sirva com qualquer servidor estático:
 npx serve .
 ```
@@ -117,7 +116,7 @@ Funciona do mesmo jeito em Vercel, Netlify ou Cloudflare Pages: basta apontar pa
 
 ## 🎨 Personalizando
 
-Quase tudo é controlado por variáveis CSS no topo do arquivo:
+A identidade visual é controlada por variáveis CSS no início de `css/styles.css`:
 
 ```css
 :root{
@@ -153,10 +152,13 @@ Quase tudo é controlado por variáveis CSS no topo do arquivo:
 
 ## ♿ Acessibilidade e performance
 
-- Respeita `prefers-reduced-motion`: usuários que pedem menos movimento recebem a versão sem animações
-- Arquivo único de ~30 KB, sem requisições além das fontes do Google Fonts
-- O áudio só toca com um clique do usuário e pode ser silenciado a qualquer momento
-- Layout responsivo, com suporte às áreas seguras de celulares (*notch*)
+- Respeita `prefers-reduced-motion`, reduzindo estímulos visuais e revelando o conteúdo sem animações decorativas
+- Canvas ajustado à densidade de pixels do dispositivo, com limite de DPR para equilibrar nitidez e custo
+- Animações de canvas e relâmpagos pausadas quando a aba fica em segundo plano
+- Navegação móvel com rolagem horizontal e foco visível para teclado
+- Áudio iniciado somente após interação e com estado exposto por `aria-pressed`
+- Estrutura leve, sem frameworks ou dependências JavaScript externas
+- Layout com suporte às áreas seguras de celulares (*notch*)
 
 > ⚠️ **Aviso:** o site tem clarões de relâmpago e luzes piscando (título, janelas). Pessoas sensíveis a estímulos luminosos devem ter cuidado.
 
@@ -183,11 +185,12 @@ Contribuições são bem-vindas, como um vampiro em casa:
 5. Abra um Pull Request
 
 ### 🦇 Ideias para o futuro
-- [ ] Galeria de arte sombria
-- [ ] Trilha sonora com coral gótico
-- [ ] Modo “Caçador” (tema claro com prata e fogo)
-- [ ] Ficha de personagem: escolha sua linhagem
-- [ ] Versão em inglês e romeno
+- [ ] Painel para personalizar efeitos visuais, intensidade e áudio ambiente
+- [ ] Ficha interativa de personagem com escolha de linhagem, atributos e origem
+- [ ] Caminhos narrativos alternativos com escolhas e diferentes desfechos
+- [ ] Galeria de arte sombria com ilustrações originais das criaturas e linhagens
+- [ ] Versões em inglês e romeno
+- [ ] Referências históricas e folclóricas para aprofundar o universo
 
 ---
 

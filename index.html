@@ -5,6 +5,13 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#050304">
+  <meta name="description" content="Atravesse os portões de Sanguis Noctis: uma experiência gótica interativa inspirada nas lendas dos Cárpatos, criaturas noturnas e antigas linhagens vampíricas.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Sanguis Noctis — Crônicas da Transilvânia">
+  <meta property="og:description" content="Uma experiência gótica interativa inspirada no folclore dos Cárpatos.">
+  <meta property="og:url" content="https://sanguis-noctis.vercel.app/">
+  <link rel="canonical" href="https://sanguis-noctis.vercel.app/">
   <title>Sanguis Noctis — Crônicas da Transilvânia</title>
   <link rel="stylesheet"
     href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=UnifrakturCook:wght@700&display=swap">
@@ -12,11 +19,11 @@
 </head>
 
 <body>
-  <canvas id="c"></canvas>
-  <div id="flash"></div>
-  <div id="curtain"></div>
-  <div id="prog"></div><button id="snd" type="button">🔈 Som</button>
-  <nav><a href="#hero">Cripta</a><a href="#lenda">Lenda</a><a href="#bestiario">Bestiário</a><a
+  <canvas id="c" aria-hidden="true"></canvas>
+  <div id="flash" aria-hidden="true"></div>
+  <div id="curtain" aria-hidden="true"></div>
+  <div id="prog" role="progressbar" aria-label="Progresso da página" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"></div><button id="snd" type="button" aria-pressed="false" aria-label="Ativar som ambiente">🔈 Som</button>
+  <nav aria-label="Navegação principal"><a href="#hero">Cripta</a><a href="#lenda">Lenda</a><a href="#bestiario">Bestiário</a><a
       href="#linhagens">Linhagens</a><a href="#rituais">Rituais</a><a href="#pacto">Pacto</a><a
       href="#alvorada">Alvorada</a></nav>
 
@@ -146,7 +153,10 @@
     </div>
   </section>
 
-  <div class="rule"></div>
+  <div class="rule">
+      <article class="card rv"><span class="ic" aria-hidden="true">✧</span><h3>Irmandade do Véu</h3><small>Oráculos</small><p>Guardam presságios e memórias proibidas, lendo o futuro nas cicatrizes do sangue.</p></article>
+      <article class="card rv"><span class="ic" aria-hidden="true">☾</span><h3>Vigília Carmesim</h3><small>Sentinelas</small><p>Protegem os pactos antigos e vigiam os limites entre o mundo dos vivos e o dos mortos.</p></article>
+    </div>
   <section id="rituais">
     <h2 class="rv">Rituais de Proteção</h2>
     <div class="sub rv">Para sobreviver até o amanhecer</div>

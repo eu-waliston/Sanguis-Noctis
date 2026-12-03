@@ -956,3 +956,25 @@ body.dawn::after {
     animation: none;
     opacity: 0
 }
+
+/* ── Refinamentos de acessibilidade, mobile e desempenho ── */
+:focus-visible { outline: 2px solid var(--bright); outline-offset: 4px; }
+nav { max-width: 100%; overflow-x: auto; overscroll-behavior-x: contain; scrollbar-width: thin; scrollbar-color: var(--blood) transparent; }
+nav a { white-space: nowrap; }
+#prog { transform-origin: left center; }
+@media (max-width: 640px) {
+  body { font-size: 18px; cursor: auto; }
+  nav { justify-content: flex-start; flex-wrap: nowrap; gap: .9rem; padding: .85rem 1rem; -webkit-overflow-scrolling: touch; }
+  nav a { font-size: .62rem; letter-spacing: .12em; }
+  section { padding-inline: 1.1rem; }
+  .ritual li { padding-left: 3.4rem; }
+  #snd { right: .65rem; bottom: calc(.65rem + env(safe-area-inset-bottom, 0px)); }
+}
+@media (hover: none), (pointer: coarse) {
+  .card:hover, .ritual li:hover { transform: none; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .rv { opacity: 1; transform: none; filter: none; }
+  .tr, .eyes, .mb, .fog, body::after { display: none !important; }
+}
