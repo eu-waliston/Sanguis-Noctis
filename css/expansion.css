@@ -1,5 +1,5 @@
 
-#noctis-tools{position:fixed;right:1rem;bottom:1rem;z-index:80;display:flex;gap:.5rem;flex-wrap:wrap;justify-content:flex-end}
+#noctis-tools{position:fixed;left:1rem;bottom:1rem;z-index:80;display:flex;gap:.5rem;flex-wrap:wrap;justify-content:flex-start}
 .noctis-tool,.noctis-actions button{border:1px solid var(--blood);background:#0d0709ef;color:var(--bone);padding:.65rem .9rem;font:600 .68rem 'Cinzel',serif;letter-spacing:.1em;text-transform:uppercase;cursor:pointer}
 .noctis-tool:hover,.noctis-actions button:hover{background:var(--deep);color:#fff}
 .noctis-panel{position:fixed;inset:0;z-index:100;background:#000c;display:none;place-items:center;padding:1rem}
@@ -30,5 +30,5 @@ body.noctis-no-ambient .fog,body.noctis-no-ambient .mb,body.noctis-no-ambient .e
 body.noctis-low-effects .moon{animation:none;box-shadow:none}body.noctis-low-effects .drip,body.noctis-low-effects .tr{display:none!important}
 body.noctis-intensity-low .moon{box-shadow:0 0 35px 12px #9b0a1444}
 body.noctis-intensity-high .moon{box-shadow:0 0 150px 55px #9b0a14aa,0 0 280px 110px #4a050988}
-@media(max-width:640px){#noctis-tools{right:.5rem;bottom:.5rem}.noctis-tool{font-size:.58rem;padding:.55rem}.noctis-section{padding:4rem 1.1rem}.noctis-stats{grid-template-columns:1fr}}
+@media(max-width:640px){#noctis-tools{left:.5rem;bottom:.5rem}.noctis-tool{font-size:.58rem;padding:.55rem}.noctis-section{padding:4rem 1.1rem}.noctis-stats{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:reduce){.noctis-panel,.noctis-card,.noctis-tool{transition:none!important}}
