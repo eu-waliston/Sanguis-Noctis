@@ -18,8 +18,8 @@
         if (document.hidden) return;
         x.clearRect(0, 0, W, H);
         x.strokeStyle = 'rgba(176,12,24,.5)'; x.lineWidth = 1.3; x.beginPath();
-        rain.forEach(function (r) { x.moveTo(r.x, r.y); x.lineTo(r.x - 1, r.y + r.l); r.y += r.v; if (r.y > H) { r.y = -20; r.x = Math.random() * W } }); x.stroke();
-        bats.forEach(function (b) { b.x += b.v * 1.4; b.y += Math.sin(t * .003 + b.p) * 1.2; if (b.x > W + 60) { b.x = -60; b.y = Math.random() * H * .7 } bat(b, t) });
+        if (!document.body.classList.contains('noctis-no-rain')) { rain.forEach(function (r) { x.moveTo(r.x, r.y); x.lineTo(r.x - 1, r.y + r.l); r.y += r.v; if (r.y > H) { r.y = -20; r.x = Math.random() * W } }); x.stroke(); }
+        if (!document.body.classList.contains('noctis-no-ambient')) { bats.forEach(function (b) { b.x += b.v * 1.4; b.y += Math.sin(t * .003 + b.p) * 1.2; if (b.x > W + 60) { b.x = -60; b.y = Math.random() * H * .7 } bat(b, t) }); }
         if (!document.hidden) requestAnimationFrame(loop);
     }
     if (!reducedMotion) requestAnimationFrame(loop);
@@ -55,15 +55,15 @@
     var mo = document.querySelector('.moon'); if (finePointer && !reducedMotion && mo) addEventListener('pointermove', function (e) { mo.style.translate = ((e.clientX / innerWidth - .5) * -34) + 'px ' + ((e.clientY / innerHeight - .5) * -22) + 'px' }, { passive: true });
     document.querySelectorAll('.card').forEach(function (cd) { cd.addEventListener('pointermove', function (e) { var r = cd.getBoundingClientRect(); cd.style.setProperty('--ry', ((e.clientX - r.left) / r.width - .5) * 14 + 'deg'); cd.style.setProperty('--rx', -((e.clientY - r.top) / r.height - .5) * 14 + 'deg') }); cd.addEventListener('pointerleave', function () { cd.style.setProperty('--rx', '0deg'); cd.style.setProperty('--ry', '0deg') }) });
     // ambient sound: wind, drone, heartbeat
-    var ac, pl = false, sb = document.getElementById('snd');
-    function th(t, f) { var o = ac.createOscillator(), g = ac.createGain(), s = ac.currentTime + t; o.frequency.setValueAtTime(f, s); o.frequency.exponentialRampToValueAtTime(35, s + .18); g.gain.setValueAtTime(.0001, s); g.gain.exponentialRampToValueAtTime(.5, s + .02); g.gain.exponentialRampToValueAtTime(.0001, s + .22); o.connect(g); g.connect(ac.destination); o.start(s); o.stop(s + .25) }
+    var ac, master, audioVolume = (typeof window.SanguisAudioVolume === 'number' ? window.SanguisAudioVolume : .65), pl = false, sb = document.getElementById('snd'); window.SanguisAudio = { setVolume: function (v) { audioVolume = Math.max(0, Math.min(1, v)); if (master) master.gain.setTargetAtTime(audioVolume, ac.currentTime, .08); } };
+    function th(t, f) { var o = ac.createOscillator(), g = ac.createGain(), s = ac.currentTime + t; o.frequency.setValueAtTime(f, s); o.frequency.exponentialRampToValueAtTime(35, s + .18); g.gain.setValueAtTime(.0001, s); g.gain.exponentialRampToValueAtTime(.5, s + .02); g.gain.exponentialRampToValueAtTime(.0001, s + .22); o.connect(g); g.connect(master); o.start(s); o.stop(s + .25) }
     sb.addEventListener('click', function () {
         if (!ac) {
-            try { ac = new (window.AudioContext || window.webkitAudioContext)() } catch (er) { return }
+            try { ac = new (window.AudioContext || window.webkitAudioContext)(); master = ac.createGain(); master.gain.value = audioVolume; master.connect(ac.destination); window.SanguisAudio = { setVolume: function (v) { audioVolume = Math.max(0, Math.min(1, v)); if (master) master.gain.setTargetAtTime(audioVolume, ac.currentTime, .08); } }; } catch (er) { return }
             var bf = ac.createBuffer(1, ac.sampleRate * 2, ac.sampleRate), d = bf.getChannelData(0); for (var i = 0; i < d.length; i++)d[i] = Math.random() * 2 - 1;
             var n = ac.createBufferSource(); n.buffer = bf; n.loop = true; var lp = ac.createBiquadFilter(); lp.type = 'lowpass'; lp.frequency.value = 420; var g = ac.createGain(); g.gain.value = .13;
-            var lf = ac.createOscillator(), lg = ac.createGain(); lf.frequency.value = .11; lg.gain.value = 260; lf.connect(lg); lg.connect(lp.frequency); lf.start(); n.connect(lp); lp.connect(g); g.connect(ac.destination); n.start();
-            var o = ac.createOscillator(), og = ac.createGain(); o.type = 'sawtooth'; o.frequency.value = 55; og.gain.value = .025; o.connect(og); og.connect(ac.destination); o.start();
+            var lf = ac.createOscillator(), lg = ac.createGain(); lf.frequency.value = .11; lg.gain.value = 260; lf.connect(lg); lg.connect(lp.frequency); lf.start(); n.connect(lp); lp.connect(g); g.connect(master); n.start();
+            var o = ac.createOscillator(), og = ac.createGain(); o.type = 'sawtooth'; o.frequency.value = 55; og.gain.value = .025; o.connect(og); og.connect(master); o.start();
             setInterval(function () { if (pl) { th(0, 70); th(.3, 55) } }, 1700)
         }
         pl = !pl; ac[pl ? 'resume' : 'suspend'](); sb.textContent = pl ? '🔊 Silenciar' : '🔈 Som'; sb.setAttribute('aria-pressed', String(pl)); sb.setAttribute('aria-label', pl ? 'Desativar som ambiente' : 'Ativar som ambiente')
