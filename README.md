@@ -219,6 +219,27 @@ As escolhas da ficha e as preferências podem ser guardadas na sessão do navega
 
 ---
 
+## 🩸 Mundo vivo e continuidade
+
+A expansão Living World transforma a exploração em uma jornada persistente, sem contas ou serviços externos.
+
+- **Descobertas secretas:** sete selos escondidos em diferentes seções, com textos narrativos e registro de descoberta.
+- **Conquistas:** dez marcos desbloqueáveis por exploração, criação de personagem, pacto, narrativa, retorno e investigação.
+- **Diário da noite:** histórico local de visitas, seções descobertas, segredos e conquistas.
+- **Mundo vivo:** presságios atmosféricos aparecem em intervalos variáveis, sem interromper diálogos ou a navegação.
+- **Continuidade:** registra visitas e a data da última passagem, reconhece retornos e preserva o progresso.
+- **Idiomas:** textos do novo sistema em português, inglês e romeno.
+- **Acessibilidade:** controles por teclado, foco visível, diálogos com contenção de foco e respeito a `prefers-reduced-motion`.
+
+Os dados dessa expansão ficam no navegador, sob a chave `noctis-living-world-v1`, usando `localStorage`. Não existe conta, sincronização entre dispositivos ou coleta remota. O diário pode ser limpo pela própria interface.
+
+### Módulos
+
+- `js/world.js`: estado da jornada, descobertas, conquistas, diário e eventos.
+- `css/world.css`: componentes visuais da expansão.
+
+---
+
 ## 📄 Licença
 
 Distribuído sob a licença **MIT**. Veja o arquivo `LICENSE` para mais detalhes.
