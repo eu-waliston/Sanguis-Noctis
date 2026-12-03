@@ -94,7 +94,7 @@ var previousFocus=null;
 var originalOpen=open;
 open=function(title,html){previousFocus=document.activeElement;originalOpen(title,html)};
 var originalClose=close;
-close=function(){originalClose();if(previousFocus&&typeof previousFocus.focus==='function')previousFocus.focus()};
+close=function(){var closingWelcome=!!$('#noctis-welcome-start');originalClose();if(closingWelcome){try{localStorage.setItem('noctis-onboarding-seen','1')}catch(e){}}if(previousFocus&&typeof previousFocus.focus==='function')previousFocus.focus()};$('.noctis-close').removeEventListener('click',originalClose);$('.noctis-close').addEventListener('click',close);
 panel.addEventListener('keydown',function(e){
  if(e.key!=='Tab'||!panel.classList.contains('open'))return;
  var focusable=$$('button:not([disabled]),a[href],input:not([disabled]),select:not([disabled]),textarea:not([disabled]),[tabindex]:not([tabindex="-1"])',$('.noctis-dialog')).filter(function(el){return el.offsetParent!==null});
