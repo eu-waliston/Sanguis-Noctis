@@ -55,7 +55,7 @@
     var mo = document.querySelector('.moon'); if (finePointer && !reducedMotion && mo) addEventListener('pointermove', function (e) { mo.style.translate = ((e.clientX / innerWidth - .5) * -34) + 'px ' + ((e.clientY / innerHeight - .5) * -22) + 'px' }, { passive: true });
     document.querySelectorAll('.card').forEach(function (cd) { cd.addEventListener('pointermove', function (e) { var r = cd.getBoundingClientRect(); cd.style.setProperty('--ry', ((e.clientX - r.left) / r.width - .5) * 14 + 'deg'); cd.style.setProperty('--rx', -((e.clientY - r.top) / r.height - .5) * 14 + 'deg') }); cd.addEventListener('pointerleave', function () { cd.style.setProperty('--rx', '0deg'); cd.style.setProperty('--ry', '0deg') }) });
     // ambient sound: wind, drone, heartbeat
-    var ac, master, audioVolume = (typeof window.SanguisAudioVolume === 'number' ? window.SanguisAudioVolume : .65), pl = false, sb = document.getElementById('snd');
+    var ac, master, audioVolume = (typeof window.SanguisAudioVolume === 'number' ? window.SanguisAudioVolume : .65), pl = false, sb = document.getElementById('snd'); window.SanguisAudio = { setVolume: function (v) { audioVolume = Math.max(0, Math.min(1, v)); if (master) master.gain.setTargetAtTime(audioVolume, ac.currentTime, .08); } };
     function th(t, f) { var o = ac.createOscillator(), g = ac.createGain(), s = ac.currentTime + t; o.frequency.setValueAtTime(f, s); o.frequency.exponentialRampToValueAtTime(35, s + .18); g.gain.setValueAtTime(.0001, s); g.gain.exponentialRampToValueAtTime(.5, s + .02); g.gain.exponentialRampToValueAtTime(.0001, s + .22); o.connect(g); g.connect(master); o.start(s); o.stop(s + .25) }
     sb.addEventListener('click', function () {
         if (!ac) {
