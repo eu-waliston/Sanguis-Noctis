@@ -78,7 +78,7 @@ if(lang==='pt'){window.location.reload();return;}
 var d=pageCopy[lang];if(!d)return;
 var hero=$('#hero');if(hero){setText('.eyebrow',[d.hero[0]]);setText('.tag',[d.hero[1]]);setText('#hero .btn',[d.hero[2]])}
 setText('#lenda h2',[d.titles[0]]);setText('#bestiario h2',[d.titles[1]]);setText('#linhagens h2',[d.titles[2]]);setText('#rituais h2',[d.titles[3]]);setText('#pacto h2',[d.titles[4]]);setText('#alvorada h2',[d.titles[5]]);
-setText('#lenda .sub',[d.subs[0]]);setText('#bestiario .sub',[d.subs[1]]);setText('#linhagens .sub',[d.subs[2]]);setText('#rituais .sub',[d.subs[3]]);setText('#pacto .sub',[d.subs[4]]);setText('#alvorada .sub',[d.subs[5]]);
+setText('#galeria .sub',[lang==='en'?'Original illustrations of creatures and lineages.':'Ilustrații originale ale creaturilor și descendențelor.']);setText('#arquivo .sub',[tr('sources')]);setText('#arquivo .noctis-note',[tr('caveat')]);setText('#lenda .sub',[d.subs[0]]);setText('#bestiario .sub',[d.subs[1]]);setText('#linhagens .sub',[d.subs[2]]);setText('#rituais .sub',[d.subs[3]]);setText('#pacto .sub',[d.subs[4]]);setText('#alvorada .sub',[d.subs[5]]);
 setText('#lenda p',d.legend);setText('#arquivo .noctis-card h3',d.archiveTitles);setText('#arquivo .noctis-card p',d.archive);setText('#bestiario .card small',d.beasts.slice(0,4));setText('#bestiario .card p',d.beasts.slice(4));
 setText('#linhagens .card small',d.houses.slice(0,7));setText('#linhagens .card p',d.houses.slice(7));
 setText('#rituais li',d.rituals);setText('#pacto p',[d.pact]);setText('#alvorada p',[d.dawn]);setText('footer',[d.footer]);
