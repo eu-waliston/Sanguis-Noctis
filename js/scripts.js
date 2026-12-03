@@ -18,8 +18,8 @@
         if (document.hidden) return;
         x.clearRect(0, 0, W, H);
         x.strokeStyle = 'rgba(176,12,24,.5)'; x.lineWidth = 1.3; x.beginPath();
-        rain.forEach(function (r) { x.moveTo(r.x, r.y); x.lineTo(r.x - 1, r.y + r.l); r.y += r.v; if (r.y > H) { r.y = -20; r.x = Math.random() * W } }); x.stroke();
-        bats.forEach(function (b) { b.x += b.v * 1.4; b.y += Math.sin(t * .003 + b.p) * 1.2; if (b.x > W + 60) { b.x = -60; b.y = Math.random() * H * .7 } bat(b, t) });
+        if (!document.body.classList.contains('noctis-no-rain')) { rain.forEach(function (r) { x.moveTo(r.x, r.y); x.lineTo(r.x - 1, r.y + r.l); r.y += r.v; if (r.y > H) { r.y = -20; r.x = Math.random() * W } }); x.stroke(); }
+        if (!document.body.classList.contains('noctis-no-ambient')) { bats.forEach(function (b) { b.x += b.v * 1.4; b.y += Math.sin(t * .003 + b.p) * 1.2; if (b.x > W + 60) { b.x = -60; b.y = Math.random() * H * .7 } bat(b, t) }); }
         if (!document.hidden) requestAnimationFrame(loop);
     }
     if (!reducedMotion) requestAnimationFrame(loop);
