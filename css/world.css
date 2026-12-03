@@ -1,0 +1,34 @@
+/* Sanguis Noctis · Living World */
+#noctis-tools{max-width:min(850px,calc(100vw - 2rem))}
+.noctis-secret{display:inline-flex;align-items:center;gap:.35rem;margin:.8rem .35rem 0 0;padding:.42rem .65rem;border:1px solid #54202a;background:#090507d9;color:var(--ash);font:600 .62rem 'Cinzel',serif;letter-spacing:.08em;cursor:pointer;transition:.25s ease}
+.noctis-secret:hover:not(:disabled),.noctis-secret:focus-visible{color:var(--bone);border-color:var(--bright);box-shadow:0 0 18px #9b0a1444}
+.noctis-secret:disabled{color:var(--bright);cursor:default;opacity:.8}
+.noctis-omen{position:fixed;z-index:120;left:50%;bottom:5.2rem;transform:translate(-50%,14px);width:min(560px,calc(100vw - 2rem));padding:.9rem 1.1rem;border:1px solid #74202b;background:linear-gradient(120deg,#100609f5,#25090ff5);color:var(--bone);text-align:center;font:italic 1.05rem 'Cormorant Garamond',serif;box-shadow:0 12px 50px #000b,0 0 26px #9b0a1433;opacity:0;pointer-events:none;transition:opacity .35s ease,transform .35s ease}
+.noctis-omen.visible{opacity:1;transform:translate(-50%,0)}
+.noctis-world-modal{position:fixed;inset:0;z-index:130;display:none;place-items:center;padding:1rem;background:#000d}
+.noctis-world-modal.open{display:grid}
+.noctis-world-dialog{width:min(760px,100%);max-height:min(86vh,900px);overflow:auto;padding:clamp(1rem,4vw,2rem);border:1px solid #6b1019;background:linear-gradient(145deg,#16090d,#050304);box-shadow:0 0 80px #9b0a1444}
+.noctis-world-dialog header{display:flex;align-items:center;justify-content:space-between;gap:1rem}
+.noctis-world-dialog h2{margin:0;color:var(--bright);font:700 clamp(1.8rem,5vw,3rem) 'UnifrakturCook',serif}
+.noctis-world-dialog h3{margin:1.4rem 0 .6rem;color:var(--bone);font:600 .9rem 'Cinzel',serif;letter-spacing:.12em}
+.noctis-world-close{border:1px solid #54202a;background:transparent;color:var(--bone);padding:.5rem .75rem;cursor:pointer}
+.noctis-world-summary{display:flex;flex-wrap:wrap;gap:.5rem 1.5rem;color:var(--ash);border-bottom:1px solid #3a0a10}
+.noctis-world-secrets{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:.4rem;padding-left:1.2rem;color:var(--bone)}
+.noctis-world-journal{display:grid;gap:.65rem;padding-left:1.4rem}
+.noctis-world-journal li{padding:.65rem .8rem;border-left:2px solid var(--blood);background:#0d070988}
+.noctis-world-journal time{color:var(--bright);font:.62rem 'Cinzel',serif;letter-spacing:.06em}
+.noctis-world-journal p{margin:.25rem 0 0;color:var(--bone);font-size:1rem}
+.noctis-world-awards{display:grid;gap:.55rem}
+.noctis-world-award{display:grid;grid-template-columns:2rem 1fr auto;align-items:center;gap:.7rem;padding:.8rem;border:1px solid #3a0a10;background:#0d070988}
+.noctis-world-award>span{color:var(--bright);font-size:1.4rem;text-align:center}
+.noctis-world-award h3{margin:0;color:var(--bone);font:600 .78rem 'Cinzel',serif}
+.noctis-world-award p{margin:.25rem 0 0;color:var(--ash);font-size:.95rem}
+.noctis-world-award small{color:var(--bright);font:.58rem 'Cinzel',serif;text-transform:uppercase}
+.noctis-world-award.locked{opacity:.48;filter:grayscale(.7)}
+.noctis-world-actions{display:flex;justify-content:flex-end;margin-top:1rem}
+.noctis-world-actions button{border:1px solid #74202b;background:#16090d;color:var(--bone);padding:.6rem .85rem;cursor:pointer;font:.65rem 'Cinzel',serif}
+#noctis-world-diary,#noctis-world-awards{white-space:nowrap}
+#noctis-world-achievement-count{color:var(--bright)}
+.noctis-world-dialog :focus-visible{outline:2px solid var(--bright);outline-offset:3px}
+@media(max-width:640px){#noctis-tools{max-width:calc(100vw - 1rem);gap:.3rem}#noctis-world-diary,#noctis-world-awards{font-size:.53rem;padding:.5rem .55rem}.noctis-omen{bottom:6rem;font-size:.95rem}.noctis-world-award{grid-template-columns:1.5rem 1fr}.noctis-world-award small{grid-column:2}}
+@media(prefers-reduced-motion:reduce){.noctis-omen,.noctis-secret{transition:none}}
