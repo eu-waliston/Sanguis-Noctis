@@ -25,7 +25,7 @@
 .noctis-story{max-width:760px;margin:auto;padding:1.5rem;border:1px solid #4b1019;background:#0d0709}
 .noctis-note{border-left:2px solid var(--blood);padding:.5rem 1rem;color:var(--ash);font-size:.95rem}
 .noctis-muted{color:var(--ash);font-size:.9rem}
-body.noctis-no-rain #c{opacity:0}body.noctis-no-lightning #flash{display:none}
+body.noctis-no-lightning #flash{display:none}body.noctis-low-effects canvas{opacity:.25}
 body.noctis-no-ambient .fog,body.noctis-no-ambient .mb,body.noctis-no-ambient .eyes{display:none!important}
 body.noctis-low-effects .moon{animation:none;box-shadow:none}body.noctis-low-effects .drip,body.noctis-low-effects .tr{display:none!important}
 body.noctis-intensity-low .moon{box-shadow:0 0 35px 12px #9b0a1444}
