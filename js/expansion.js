@@ -97,7 +97,7 @@ var originalClose=close;
 close=function(){originalClose();if(previousFocus&&typeof previousFocus.focus==='function')previousFocus.focus()};
 panel.addEventListener('keydown',function(e){
  if(e.key!=='Tab'||!panel.classList.contains('open'))return;
- var focusable=$('button:not([disabled]),a[href],input:not([disabled]),select:not([disabled]),textarea:not([disabled]),[tabindex]:not([tabindex="-1"])',$('.noctis-dialog')).filter(function(el){return el.offsetParent!==null});
+ var focusable=$$('button:not([disabled]),a[href],input:not([disabled]),select:not([disabled]),textarea:not([disabled]),[tabindex]:not([tabindex="-1"])',$('.noctis-dialog')).filter(function(el){return el.offsetParent!==null});
  if(!focusable.length)return;
  var first=focusable[0],last=focusable[focusable.length-1];
  if(e.shiftKey&&document.activeElement===first){e.preventDefault();last.focus()}
