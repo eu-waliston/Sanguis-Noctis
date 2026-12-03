@@ -55,11 +55,11 @@
     var mo = document.querySelector('.moon'); if (finePointer && !reducedMotion && mo) addEventListener('pointermove', function (e) { mo.style.translate = ((e.clientX / innerWidth - .5) * -34) + 'px ' + ((e.clientY / innerHeight - .5) * -22) + 'px' }, { passive: true });
     document.querySelectorAll('.card').forEach(function (cd) { cd.addEventListener('pointermove', function (e) { var r = cd.getBoundingClientRect(); cd.style.setProperty('--ry', ((e.clientX - r.left) / r.width - .5) * 14 + 'deg'); cd.style.setProperty('--rx', -((e.clientY - r.top) / r.height - .5) * 14 + 'deg') }); cd.addEventListener('pointerleave', function () { cd.style.setProperty('--rx', '0deg'); cd.style.setProperty('--ry', '0deg') }) });
     // ambient sound: wind, drone, heartbeat
-    var ac, master, pl = false, sb = document.getElementById('snd');
+    var ac, master, audioVolume = .65, pl = false, sb = document.getElementById('snd');
     function th(t, f) { var o = ac.createOscillator(), g = ac.createGain(), s = ac.currentTime + t; o.frequency.setValueAtTime(f, s); o.frequency.exponentialRampToValueAtTime(35, s + .18); g.gain.setValueAtTime(.0001, s); g.gain.exponentialRampToValueAtTime(.5, s + .02); g.gain.exponentialRampToValueAtTime(.0001, s + .22); o.connect(g); g.connect(master); o.start(s); o.stop(s + .25) }
     sb.addEventListener('click', function () {
         if (!ac) {
-            try { ac = new (window.AudioContext || window.webkitAudioContext)(); master = ac.createGain(); master.gain.value = .65; master.connect(ac.destination); window.SanguisAudio = { setVolume: function (v) { if (master) master.gain.setTargetAtTime(Math.max(0, Math.min(1, v)), ac.currentTime, .08); } }; } catch (er) { return }
+            try { ac = new (window.AudioContext || window.webkitAudioContext)(); master = ac.createGain(); master.gain.value = audioVolume; master.connect(ac.destination); window.SanguisAudio = { setVolume: function (v) { audioVolume = Math.max(0, Math.min(1, v)); if (master) master.gain.setTargetAtTime(audioVolume, ac.currentTime, .08); } }; } catch (er) { return }
             var bf = ac.createBuffer(1, ac.sampleRate * 2, ac.sampleRate), d = bf.getChannelData(0); for (var i = 0; i < d.length; i++)d[i] = Math.random() * 2 - 1;
             var n = ac.createBufferSource(); n.buffer = bf; n.loop = true; var lp = ac.createBiquadFilter(); lp.type = 'lowpass'; lp.frequency.value = 420; var g = ac.createGain(); g.gain.value = .13;
             var lf = ac.createOscillator(), lg = ac.createGain(); lf.frequency.value = .11; lg.gain.value = 260; lf.connect(lg); lg.connect(lp.frequency); lf.start(); n.connect(lp); lp.connect(g); g.connect(master); n.start();
