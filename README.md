@@ -152,10 +152,13 @@ A identidade visual é controlada por variáveis CSS no início de `css/styles.c
 
 ## ♿ Acessibilidade e performance
 
-- Respeita `prefers-reduced-motion`: usuários que pedem menos movimento recebem a versão sem animações
+- Respeita `prefers-reduced-motion`, reduzindo estímulos visuais e revelando o conteúdo sem animações decorativas
+- Canvas ajustado à densidade de pixels do dispositivo, com limite de DPR para equilibrar nitidez e custo
+- Animações de canvas e relâmpagos pausadas quando a aba fica em segundo plano
+- Navegação móvel com rolagem horizontal e foco visível para teclado
+- Áudio iniciado somente após interação e com estado exposto por `aria-pressed`
 - Estrutura leve, sem frameworks ou dependências JavaScript externas
-- O áudio só toca com um clique do usuário e pode ser silenciado a qualquer momento
-- Layout responsivo, com suporte às áreas seguras de celulares (*notch*)
+- Layout com suporte às áreas seguras de celulares (*notch*)
 
 > ⚠️ **Aviso:** o site tem clarões de relâmpago e luzes piscando (título, janelas). Pessoas sensíveis a estímulos luminosos devem ter cuidado.
 
