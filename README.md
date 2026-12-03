@@ -185,12 +185,25 @@ Contribuições são bem-vindas, como um vampiro em casa:
 5. Abra um Pull Request
 
 ### 🦇 Ideias para o futuro
-- [ ] Painel para personalizar efeitos visuais, intensidade e áudio ambiente
-- [ ] Ficha interativa de personagem com escolha de linhagem, atributos e origem
-- [ ] Caminhos narrativos alternativos com escolhas e diferentes desfechos
-- [ ] Galeria de arte sombria com ilustrações originais das criaturas e linhagens
-- [ ] Versões em inglês e romeno
-- [ ] Referências históricas e folclóricas para aprofundar o universo
+- [x] Painel para personalizar efeitos visuais, intensidade e áudio ambiente
+- [x] Ficha interativa de personagem com escolha de linhagem, atributos e origem
+- [x] Caminhos narrativos alternativos com escolhas e diferentes desfechos
+- [x] Galeria de arte sombria com ilustrações vetoriais originais das criaturas e linhagens
+- [x] Seletor de idioma com versões em inglês e romeno para a interface e novos módulos
+- [x] Arquivo histórico e folclórico com referências externas e distinção entre história e ficção
+
+---
+
+## 🦇 Expansão interativa
+
+- **Painel de ambiente:** ativa ou desativa chuva, relâmpagos e elementos atmosféricos, ajusta intensidade e volume.
+- **Ficha de personagem:** escolhe nome, uma das sete linhagens, origem e distribui oito pontos entre quatro atributos. A ficha fica salva durante a sessão.
+- **Narrativa ramificada:** decisões conduzem a quatro desfechos diferentes.
+- **Galeria vetorial:** retratos SVG originais para criaturas e linhagens.
+- **Idiomas:** português, inglês e romeno, com seletor no painel flutuante.
+- **Arquivo:** contexto histórico de Vlad III, literatura de Bram Stoker e referências gerais ao folclore vampírico.
+
+As escolhas da ficha e as preferências podem ser guardadas na sessão do navegador. As linhagens são ficcionais; as tradições folclóricas são apresentadas como variantes regionais, não como um cânone único.
 
 ---
 
