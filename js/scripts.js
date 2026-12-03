@@ -26,7 +26,22 @@
     document.addEventListener('visibilitychange', function () { if (!document.hidden && !reducedMotion) requestAnimationFrame(loop); });
     // lightning
     var f = document.getElementById('flash');
-    (function z() { setTimeout(function () { f.style.transition = 'none'; f.style.opacity = .55; setTimeout(function () { f.style.opacity = .05 }, 70); setTimeout(function () { f.style.opacity = .4 }, 150); setTimeout(function () { f.style.transition = 'opacity 1s'; f.style.opacity = 0 }, 230); z() }, 5000 + Math.random() * 9000) })();
+    var lightningTimer;
+    function scheduleLightning() {
+        if (reducedMotion || document.hidden) return;
+        lightningTimer = setTimeout(function () {
+            if (document.hidden) return;
+            f.style.transition = 'none'; f.style.opacity = .55;
+            setTimeout(function () { f.style.opacity = .05 }, 70);
+            setTimeout(function () { f.style.opacity = .4 }, 150);
+            setTimeout(function () { f.style.transition = 'opacity 1s'; f.style.opacity = 0; scheduleLightning() }, 230);
+        }, 5000 + Math.random() * 9000);
+    }
+    scheduleLightning();
+    document.addEventListener('visibilitychange', function () {
+        if (document.hidden) clearTimeout(lightningTimer);
+        else scheduleLightning();
+    });
     // blood trail
     var last = 0; if (finePointer && !reducedMotion) addEventListener('pointermove', function (e) { var n = Date.now(); if (n - last < 55) return; last = n; var d = document.createElement('i'); d.className = 'tr'; d.style.left = e.clientX - 3 + 'px'; d.style.top = e.clientY + 'px'; document.body.appendChild(d); setTimeout(function () { d.remove() }, 1000) });
     // blood-curtain transition
