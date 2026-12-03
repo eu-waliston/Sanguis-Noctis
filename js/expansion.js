@@ -3,9 +3,9 @@
 'use strict';
 var $=function(s,r){return(r||document).querySelector(s)}, $$=function(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s))};
 var dict={
-pt:{settings:'Configurações da noite',character:'Sua personagem',story:'Crônicas interativas',gallery:'Galeria das sombras',lore:'Arquivo dos Cárpatos',effects:'Efeitos visuais',rain:'Chuva de sangue',lightning:'Relâmpagos',ambient:'Névoa, morcegos e olhos',intensity:'Intensidade dos efeitos',audio:'Volume ambiente',close:'Fechar',save:'Guardar preferências',name:'Nome da personagem',lineage:'Escolha sua linhagem',origin:'Origem',attributes:'Atributos',points:'Pontos restantes',strength:'Força',cunning:'Astúcia',will:'Vontade',presence:'Presença',create:'Gravar ficha',saved:'Ficha gravada nesta sessão.',intro:'A carta chegou sem selo. Dentro, apenas uma frase: “A cripta despertou”.',choose:'Escolha seu caminho',sources:'Fontes e contexto',historic:'História documentada',folklore:'Tradição oral e folclore',caveat:'As linhagens e personagens são ficcionais. As referências folclóricas variam por região e época.',settingHelp:'As alterações visuais são aplicadas imediatamente. O áudio precisa ser ativado pelo botão Som.'},
-en:{settings:'Night settings',character:'Your character',story:'Interactive chronicles',gallery:'Gallery of shadows',lore:'Carpathian archive',effects:'Visual effects',rain:'Blood rain',lightning:'Lightning',ambient:'Fog, bats and eyes',intensity:'Effect intensity',audio:'Ambient volume',close:'Close',save:'Save preferences',name:'Character name',lineage:'Choose your lineage',origin:'Origin',attributes:'Attributes',points:'Points remaining',strength:'Strength',cunning:'Cunning',will:'Will',presence:'Presence',create:'Save character',saved:'Character saved for this session.',intro:'The letter arrived without a seal. Inside, one sentence: “The crypt has awakened”.',choose:'Choose your path',sources:'Sources and context',historic:'Documented history',folklore:'Oral tradition and folklore',caveat:'Lineages and characters are fictional. Folklore references vary by region and period.',settingHelp:'Visual changes apply immediately. Audio must first be enabled with the Sound button.'},
-ro:{settings:'Setările nopții',character:'Personajul tău',story:'Cronici interactive',gallery:'Galeria umbrelor',lore:'Arhiva Carpaților',effects:'Efecte vizuale',rain:'Ploaie de sânge',lightning:'Fulger',ambient:'Ceață, lilieci și ochi',intensity:'Intensitatea efectelor',audio:'Volum ambiental',close:'Închide',save:'Salvează preferințele',name:'Numele personajului',lineage:'Alege descendența',origin:'Origine',attributes:'Atribute',points:'Puncte rămase',strength:'Forță',cunning:'Viclenie',will:'Voință',presence:'Prezență',create:'Salvează personajul',saved:'Personaj salvat în această sesiune.',intro:'Scrisoarea a sosit fără sigiliu. Înăuntru: „Cripta s-a trezit”.',choose:'Alege-ți calea',sources:'Surse și context',historic:'Istorie documentată',folklore:'Tradiție orală și folclor',caveat:'Descendențele și personajele sunt fictive. Referințele folclorice diferă în funcție de regiune și epocă.',settingHelp:'Modificările vizuale se aplică imediat. Sunetul trebuie activat mai întâi cu butonul Sunet.'}
+pt:{settings:'Configurações da noite',welcome:'Bem-vindo à noite',welcomeText:'Explore as linhagens, descubra o bestiário e escreva seu próprio caminho. Suas preferências e sua personagem poderão continuar salvas quando você voltar.',begin:'Iniciar exploração',skip:'Pular introdução',progress:'Exploração',visited:'seções descobertas',character:'Sua personagem',story:'Crônicas interativas',gallery:'Galeria das sombras',lore:'Arquivo dos Cárpatos',effects:'Efeitos visuais',rain:'Chuva de sangue',lightning:'Relâmpagos',ambient:'Névoa, morcegos e olhos',intensity:'Intensidade dos efeitos',audio:'Volume ambiente',close:'Fechar',save:'Guardar preferências',name:'Nome da personagem',lineage:'Escolha sua linhagem',origin:'Origem',attributes:'Atributos',points:'Pontos restantes',strength:'Força',cunning:'Astúcia',will:'Vontade',presence:'Presença',create:'Gravar ficha',saved:'Ficha salva neste dispositivo.',intro:'A carta chegou sem selo. Dentro, apenas uma frase: “A cripta despertou”.',choose:'Escolha seu caminho',sources:'Fontes e contexto',historic:'História documentada',folklore:'Tradição oral e folclore',caveat:'As linhagens e personagens são ficcionais. As referências folclóricas variam por região e época.',settingHelp:'As alterações visuais são aplicadas imediatamente. O áudio precisa ser ativado pelo botão Som.'},
+en:{settings:'Night settings',welcome:'Welcome to the night',welcomeText:'Explore the lineages, discover the bestiary and write your own path. Your preferences and character can remain saved when you return.',begin:'Begin exploring',skip:'Skip introduction',progress:'Exploration',visited:'sections discovered',character:'Your character',story:'Interactive chronicles',gallery:'Gallery of shadows',lore:'Carpathian archive',effects:'Visual effects',rain:'Blood rain',lightning:'Lightning',ambient:'Fog, bats and eyes',intensity:'Effect intensity',audio:'Ambient volume',close:'Close',save:'Save preferences',name:'Character name',lineage:'Choose your lineage',origin:'Origin',attributes:'Attributes',points:'Points remaining',strength:'Strength',cunning:'Cunning',will:'Will',presence:'Presence',create:'Save character',saved:'Character saved on this device.',intro:'The letter arrived without a seal. Inside, one sentence: “The crypt has awakened”.',choose:'Choose your path',sources:'Sources and context',historic:'Documented history',folklore:'Oral tradition and folklore',caveat:'Lineages and characters are fictional. Folklore references vary by region and period.',settingHelp:'Visual changes apply immediately. Audio must first be enabled with the Sound button.'},
+ro:{settings:'Setările nopții',welcome:'Bine ai venit în noapte',welcomeText:'Explorează descendențele, descoperă bestiarul și scrie-ți propriul drum. Preferințele și personajul tău pot rămâne salvate când revii.',begin:'Începe explorarea',skip:'Omite introducerea',progress:'Explorare',visited:'secțiuni descoperite',character:'Personajul tău',story:'Cronici interactive',gallery:'Galeria umbrelor',lore:'Arhiva Carpaților',effects:'Efecte vizuale',rain:'Ploaie de sânge',lightning:'Fulger',ambient:'Ceață, lilieci și ochi',intensity:'Intensitatea efectelor',audio:'Volum ambiental',close:'Închide',save:'Salvează preferințele',name:'Numele personajului',lineage:'Alege descendența',origin:'Origine',attributes:'Atribute',points:'Puncte rămase',strength:'Forță',cunning:'Viclenie',will:'Voință',presence:'Prezență',create:'Salvează personajul',saved:'Personaj salvat pe acest dispozitiv.',intro:'Scrisoarea a sosit fără sigiliu. Înăuntru: „Cripta s-a trezit”.',choose:'Alege-ți calea',sources:'Surse și context',historic:'Istorie documentată',folklore:'Tradiție orală și folclor',caveat:'Descendențele și personajele sunt fictive. Referințele folclorice diferă în funcție de regiune și epocă.',settingHelp:'Modificările vizuale se aplică imediat. Sunetul trebuie activat mai întâi cu butonul Sunet.'}
 };
 var lang='pt', tr=function(k){return dict[lang][k]||dict.pt[k]||k};
 var houses=['Casa Dracul','Ordem da Rosa Negra','Círculo das Velas','Lâminas do Crepúsculo','Clã dos Catacumbas','Irmandade do Véu','Vigília Carmesim'];var origins={en:['Wallachia','Transylvania','Moldavia','Beyond the Carpathians'],ro:['Valahia','Transilvania','Moldova','Dincolo de Carpați']};var houseNames={en:['House Dracul','Order of the Black Rose','Circle of Candles','Blades of Twilight','Clan of the Catacombs','Brotherhood of the Veil','Crimson Watch'],ro:['Casa Dracul','Ordinul Trandafirului Negru','Cercul Lumânărilor','Lamele Amurgului','Clanul Catacombelor','Frăția Vălului','Straja Purpurie']};
@@ -17,13 +17,13 @@ $('.noctis-close').addEventListener('click',close);panel.addEventListener('click
 function settings(){open(tr('settings'),'<h3>'+tr('effects')+'</h3><label><input id="s-rain" type="checkbox" checked> '+tr('rain')+'</label><label><input id="s-lightning" type="checkbox" checked> '+tr('lightning')+'</label><label><input id="s-ambient" type="checkbox" checked> '+tr('ambient')+'</label><label>'+tr('intensity')+'</label><input id="s-intensity" type="range" min="0" max="2" value="1"><label>'+tr('audio')+'</label><input id="s-volume" type="range" min="0" max="100" value="65"><p class="noctis-muted">'+tr('settingHelp')+'</p><div class="noctis-actions"><button id="s-save">'+tr('save')+'</button></div>');
 function apply(){document.body.classList.toggle('noctis-no-rain',!$('#s-rain').checked);document.body.classList.toggle('noctis-no-lightning',!$('#s-lightning').checked);document.body.classList.toggle('noctis-no-ambient',!$('#s-ambient').checked);document.body.classList.toggle('noctis-low-effects',$('#s-intensity').value==='0');document.body.classList.toggle('noctis-intensity-low',$('#s-intensity').value==='0');document.body.classList.toggle('noctis-intensity-high',$('#s-intensity').value==='2');window.SanguisAudioVolume=Number($('#s-volume').value)/100;if(window.SanguisAudio)window.SanguisAudio.setVolume(window.SanguisAudioVolume)}
 ['s-rain','s-lightning','s-ambient','s-intensity','s-volume'].forEach(function(id){$('#'+id).addEventListener('input',apply)});
-$('#s-save').addEventListener('click',function(){try{sessionStorage.setItem('noctis-settings',JSON.stringify({rain:$('#s-rain').checked,lightning:$('#s-lightning').checked,ambient:$('#s-ambient').checked,intensity:$('#s-intensity').value,volume:$('#s-volume').value}))}catch(e){}close()});
-try{var v=JSON.parse(sessionStorage.getItem('noctis-settings')||'null');if(v){$('#s-rain').checked=v.rain;$('#s-lightning').checked=v.lightning;$('#s-ambient').checked=v.ambient;$('#s-intensity').value=v.intensity;$('#s-volume').value=v.volume;apply()}}catch(e){}
+$('#s-save').addEventListener('click',function(){try{localStorage.setItem('noctis-settings',JSON.stringify({rain:$('#s-rain').checked,lightning:$('#s-lightning').checked,ambient:$('#s-ambient').checked,intensity:$('#s-intensity').value,volume:$('#s-volume').value}))}catch(e){}close()});
+try{var v=JSON.parse(localStorage.getItem('noctis-settings')||'null');if(v){$('#s-rain').checked=v.rain;$('#s-lightning').checked=v.lightning;$('#s-ambient').checked=v.ambient;$('#s-intensity').value=v.intensity;$('#s-volume').value=v.volume;apply()}}catch(e){}
 }
 function character(){var html='<label>'+tr('name')+'</label><input id="ch-name" maxlength="32" placeholder="Vladis"><label>'+tr('lineage')+'</label><select id="ch-house">'+(houseNames[lang]||houses).map(function(h,i){return '<option value="'+i+'">'+h+'</option>'}).join('')+'</select><label>'+tr('origin')+'</label><select id="ch-origin">'+(origins[lang]||['Valáquia','Transilvânia','Moldávia','Além dos Cárpatos']).map(function(o){return '<option>'+o+'</option>'}).join('')+'</select><h3>'+tr('attributes')+' · <span id="ch-left">8</span> '+tr('points')+'</h3><div class="noctis-stats">'+['strength','cunning','will','presence'].map(function(k,i){return '<div class="noctis-stat"><span>'+tr(k)+'</span><input type="range" min="0" max="5" value="'+(i===2?2:0)+'" data-stat="'+k+'"><output>'+(i===2?2:0)+'</output></div>'}).join('')+'</div><p id="ch-feedback" class="noctis-note" aria-live="polite"></p><button id="ch-save" class="noctis-tool">'+tr('create')+'</button>';open(tr('character'),html);
-var sliders=$$('[data-stat]');function update(){var used=sliders.reduce(function(n,s){return n+Number(s.value)},0);$('#ch-left').textContent=8-used;sliders.forEach(function(s){s.nextElementSibling.value=s.value});$('#ch-save').disabled=used!==8;$('#ch-feedback').textContent=used===8?'':'Distribua exatamente 8 pontos.'}
+var sliders=$$('[data-stat]');try{var previousCharacter=JSON.parse(localStorage.getItem('noctis-character')||'null');if(previousCharacter){$('#ch-name').value=previousCharacter.name||'';$('#ch-house').value=String(previousCharacter.lineage||0);$('#ch-origin').value=previousCharacter.origin||$('#ch-origin').value;sliders.forEach(function(slider){var value=previousCharacter.attributes&&previousCharacter.attributes[slider.dataset.stat];if(value!==undefined)slider.value=value})}}catch(e){}function update(){var used=sliders.reduce(function(n,s){return n+Number(s.value)},0);$('#ch-left').textContent=8-used;sliders.forEach(function(s){s.nextElementSibling.value=s.value});$('#ch-save').disabled=used!==8;$('#ch-feedback').textContent=used===8?'':'Distribua exatamente 8 pontos.'}
 sliders.forEach(function(s){s.addEventListener('input',function(){var total=sliders.reduce(function(n,x){return n+Number(x.value)},0);if(total>8)s.value=Number(s.value)-(total-8);update()})});update();
-$('#ch-save').addEventListener('click',function(){var sheet={name:$('#ch-name').value.trim()||'Sem nome',lineage:$('#ch-house').value,origin:$('#ch-origin').value,attributes:Object.fromEntries(sliders.map(function(s){return[s.dataset.stat,Number(s.value)]}))};try{sessionStorage.setItem('noctis-character',JSON.stringify(sheet))}catch(e){}$('#ch-feedback').textContent=tr('saved')})
+$('#ch-save').addEventListener('click',function(){var sheet={name:$('#ch-name').value.trim()||'Sem nome',lineage:$('#ch-house').value,origin:$('#ch-origin').value,attributes:Object.fromEntries(sliders.map(function(s){return[s.dataset.stat,Number(s.value)]}))};try{localStorage.setItem('noctis-character',JSON.stringify(sheet))}catch(e){}$('#ch-feedback').textContent=tr('saved')})
 }
 var nodes={
 start:{text:'A carta aponta para três caminhos: a cripta sob o castelo, a mensageira na ponte ou o fogo que pode apagar o chamado.',choices:[['Descer à cripta','crypt'],['Confiar na mensageira','messenger'],['Queimar a carta','fire']]},
@@ -87,5 +87,65 @@ $('nav a').forEach(function(a,i){if(navLabels[i])a.textContent=navLabels[i]});
 var pact=$('#pact');if(pact)pact.textContent=lang==='en'?'Seal the pact':'Pecetluiește legământul';setText('#alvorada .btn',[lang==='en'?'Return to darkness':'Întoarce-te în întuneric']);setText('#linhagens .card h3',houseNames[lang]);var galleryNames=['Strigoi','Moroi','Vârcolac','Nosferatu'].concat(houseNames[lang]||houses);setText('#galeria .noctis-card h3',galleryNames);setText('#galeria .noctis-card p',new Array(11).fill(lang==='en'?'Original vector portrait from the Sanguis Noctis universe.':'Portret vectorial original din universul Sanguis Noctis.'));
 }
 $('#language').addEventListener('change',function(e){lang=e.target.value;document.documentElement.lang=lang==='pt'?'pt-BR':lang;$('#open-settings').textContent='⚙ '+tr('settings');$('#open-character').textContent='✦ '+tr('character');$('#open-story').textContent='✧ '+tr('story');$('#galeria h2').textContent=tr('gallery');$('#arquivo h2').textContent=tr('lore');applyLanguage()});
+
+
+/* ── Continuidade e orientação do visitante ── */
+var previousFocus=null;
+var originalOpen=open;
+open=function(title,html){previousFocus=document.activeElement;originalOpen(title,html)};
+var originalClose=close;
+close=function(){var closingWelcome=!!$('#noctis-welcome-start');originalClose();if(closingWelcome){try{localStorage.setItem('noctis-onboarding-seen','1')}catch(e){}}if(previousFocus&&typeof previousFocus.focus==='function')previousFocus.focus()};$('.noctis-close').removeEventListener('click',originalClose);$('.noctis-close').addEventListener('click',close);
+panel.addEventListener('keydown',function(e){
+ if(e.key!=='Tab'||!panel.classList.contains('open'))return;
+ var focusable=$$('button:not([disabled]),a[href],input:not([disabled]),select:not([disabled]),textarea:not([disabled]),[tabindex]:not([tabindex="-1"])',$('.noctis-dialog')).filter(function(el){return el.offsetParent!==null});
+ if(!focusable.length)return;
+ var first=focusable[0],last=focusable[focusable.length-1];
+ if(e.shiftKey&&document.activeElement===first){e.preventDefault();last.focus()}
+ else if(!e.shiftKey&&document.activeElement===last){e.preventDefault();first.focus()}
+});
+var explorationIds=['hero','lenda','bestiario','linhagens','rituais','pacto','alvorada','galeria','arquivo'];
+var visitedSections=[];
+try{visitedSections=JSON.parse(localStorage.getItem('noctis-visited')||'[]');if(!Array.isArray(visitedSections))visitedSections=[]}catch(e){visitedSections=[]}
+var progress=document.createElement('aside');
+progress.id='noctis-progress';
+progress.setAttribute('aria-label',tr('progress'));
+progress.innerHTML='<span class="noctis-progress-label">'+tr('progress')+'</span><strong id="noctis-progress-count"></strong><div class="noctis-progress-track" role="progressbar" aria-label="'+tr('progress')+'" aria-valuemin="0" aria-valuemax="'+explorationIds.length+'" aria-valuenow="0"><span id="noctis-progress-fill"></span></div>';
+document.body.appendChild(progress);
+function updateExploration(){
+ var count=explorationIds.filter(function(id){return visitedSections.indexOf(id)!==-1}).length;
+ var counter=$('#noctis-progress-count'),track=$('.noctis-progress-track'),fill=$('#noctis-progress-fill');
+ if(counter)counter.textContent=count+'/'+explorationIds.length+' '+tr('visited');
+ if(track)track.setAttribute('aria-valuenow',String(count));
+ if(fill)fill.style.width=(count/explorationIds.length*100)+'%';
+}
+function markVisited(id){
+ if(visitedSections.indexOf(id)!==-1)return;
+ visitedSections.push(id);
+ try{localStorage.setItem('noctis-visited',JSON.stringify(visitedSections))}catch(e){}
+ updateExploration();
+}
+updateExploration();
+if('IntersectionObserver'in window){
+ var observer=new IntersectionObserver(function(entries){
+  entries.forEach(function(entry){if(entry.isIntersecting)markVisited(entry.target.id)});
+ },{threshold:.18});
+ explorationIds.forEach(function(id){var section=document.getElementById(id);if(section)observer.observe(section)});
+}else{
+ explorationIds.forEach(function(id){var section=document.getElementById(id);if(section)markVisited(id)});
+}
+function showWelcome(){
+ var seen=false;try{seen=localStorage.getItem('noctis-onboarding-seen')==='1'}catch(e){}
+ if(seen)return;
+ open(tr('welcome'),'<div class="noctis-welcome"><p>'+tr('welcomeText')+'</p><p class="noctis-muted">🦇 '+tr('settingHelp')+'</p><div class="noctis-actions"><button id="noctis-welcome-start">'+tr('begin')+'</button><button id="noctis-welcome-skip">'+tr('skip')+'</button></div></div>');
+ function finish(shouldScroll){
+  try{localStorage.setItem('noctis-onboarding-seen','1')}catch(e){}
+  close();
+  if(shouldScroll){var target=document.getElementById('lenda');if(target)target.scrollIntoView({behavior:window.matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'})}
+ }
+ $('#noctis-welcome-start').addEventListener('click',function(){finish(true)});
+ $('#noctis-welcome-skip').addEventListener('click',function(){finish(false)});
+}
+if(document.readyState==='complete'||document.readyState==='interactive')showWelcome();
+else document.addEventListener('DOMContentLoaded',showWelcome,{once:true});
 
 })();

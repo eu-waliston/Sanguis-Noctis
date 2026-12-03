@@ -194,6 +194,18 @@ Contribuições são bem-vindas, como um vampiro em casa:
 
 ---
 
+## 🕯️ Experiência e continuidade do visitante
+
+- **Introdução inicial:** apresenta os principais caminhos do universo, com opção de iniciar ou pular.
+- **Progresso de exploração:** acompanha as seções descobertas e mantém o progresso entre visitas.
+- **Preferências persistentes:** configurações de efeitos e volume são guardadas no navegador.
+- **Personagem persistente:** a ficha criada pode ser reaberta e editada em visitas futuras.
+- **Diálogos acessíveis:** navegação por teclado, fechamento com Escape, contenção do foco e retorno ao elemento que abriu o painel.
+
+Os dados são armazenados localmente no navegador com `localStorage`; não há conta, servidor ou sincronização entre dispositivos.
+
+---
+
 ## 🦇 Expansão interativa
 
 - **Painel de ambiente:** ativa ou desativa chuva, relâmpagos e elementos atmosféricos, ajusta intensidade e volume.
