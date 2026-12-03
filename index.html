@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="dark">
+  <title>Sanguis Noctis — Crônicas da Transilvânia</title>
+  <link rel="stylesheet"
+    href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=UnifrakturCook:wght@700&display=swap">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+  <canvas id="c"></canvas>
+  <div id="flash"></div>
+  <div id="curtain"></div>
+  <div id="prog"></div><button id="snd" type="button">🔈 Som</button>
+  <nav><a href="#hero">Cripta</a><a href="#lenda">Lenda</a><a href="#bestiario">Bestiário</a><a
+      href="#linhagens">Linhagens</a><a href="#rituais">Rituais</a><a href="#pacto">Pacto</a><a
+      href="#alvorada">Alvorada</a></nav>
+
+  <header id="hero">
+    <div class="moon"></div>
+    <div class="mb">🦇</div>
+    <div class="fog"></div>
+    <div class="fog b"></div>
+    <svg class="castle" viewBox="0 0 1200 300" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+      <path
+        d="M0 300V230l60-30 40 20 50-60 30 10V130l20-20 20 20v90l40-20 30-80 20-40 20 40 30 80 50 10V150h30v-40l15-30 15 30v40h30v80l60-30 20-80h20V70l20-30 20 30v60h20v-30l10-20 10 20v30l30 10v100l70 20 30-90 25-60 25 60 30 90 50-30v-60l20-20 20 20v60l60 20 30-70 30 70 80-20v-90l25-30 25 30v90l50 10 60-40V300z" />
+    </svg>
+    <svg class="castle wins" viewBox="0 0 1200 300" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+      <rect x="196" y="150" width="6" height="12" />
+      <rect x="307" y="135" width="6" height="12" />
+      <rect x="420" y="165" width="6" height="11" />
+      <rect x="452" y="120" width="6" height="12" />
+      <rect x="480" y="170" width="6" height="11" />
+      <rect x="614" y="85" width="7" height="13" />
+      <rect x="626" y="106" width="6" height="12" />
+      <rect x="667" y="108" width="5" height="9" />
+    </svg>
+    <p class="eyebrow">Transilvânia · MDCDLVI</p>
+    <h1>Sanguis Noctis</h1>
+    <div class="drips" id="drips"></div>
+    <p class="tag">“Os mortos viajam depressa, e a noite pertence a quem não teme o que dorme sob a terra.”</p>
+    <a class="btn" href="#lenda">Cruzar os portões</a>
+  </header>
+
+  <div class="rule"></div>
+  <section id="lenda">
+    <h2 class="rv">A Lenda dos Cárpatos</h2>
+    <div class="sub rv">Onde os mortos não descansam</div>
+    <p class="rv dc">Entre as montanhas dos Cárpatos, onde a névoa cobre os vales e os lobos uivam para a lua rubra, o
+      povo contava histórias de mortos que se levantavam das covas. Os aldeões os chamavam de strigoi: almas inquietas
+      que bebiam a vida dos vivos e deixavam o gado seco e as crianças pálidas.</p>
+    <p class="rv">Sobre essa terra pairou a sombra de Vlad, o Empalador, príncipe da Valáquia, cuja crueldade virou
+      lenda. Séculos depois, a pena de Bram Stoker o transformou em Drácula, o conde que cruzou o mar escondido em
+      caixas de terra. Desde então, o castelo no alto do penhasco nunca ficou vazio na imaginação do mundo.</p>
+    <p class="rv">Nos jogos e nas crônicas de sociedades secretas de sangue, os vampiros governam das sombras: cortes
+      ancestrais, pactos e traições que atravessam séculos. Aqui, tudo isso se reúne sob a mesma lua.</p>
+  </section>
+
+  <div class="rule"></div>
+  <section id="bestiario">
+    <h2 class="rv">Bestiário Noturno</h2>
+    <div class="sub rv">Quatro faces da morte que anda</div>
+    <div class="grid">
+      <article class="card rv"><span class="ic"><svg viewBox="0 0 48 48" aria-hidden="true">
+            <path
+              d="M24 18l-3-6-1 6C14 14 8 15 3 20c4 0 6 2 7 5 3-2 6-1 8 2 2-3 4-4 6-4s4 1 6 4c2-3 5-4 8-2 1-3 3-5 7-5-5-5-11-6-17-2l-1-6-3 6z" />
+          </svg></span>
+        <h3>Strigoi</h3><small>Revenante · Cárpatos</small>
+        <p>O morto que sai da cova ao anoitecer. Reconhece-se pelo corpo intacto, pelas unhas crescidas e pelos lábios
+          manchados.</p>
+      </article>
+      <article class="card rv"><span class="ic"><svg viewBox="0 0 48 48" aria-hidden="true">
+            <path d="M24 5C24 5 12 20 12 29a12 12 0 0 0 24 0C36 20 24 5 24 5z" />
+            <path d="M18 30a6 6 0 0 0 5 6" fill="none" />
+          </svg></span>
+        <h3>Moroi</h3><small>Espectro · Valáquia</small>
+        <p>Espírito sedento que ronda a casa dos vivos. Dizem que nasce de quem morreu sem rito, e que seu rastro é um
+          frio de cripta.</p>
+      </article>
+      <article class="card rv"><span class="ic"><svg viewBox="0 0 48 48" aria-hidden="true">
+            <path d="M30 6a17 17 0 1 0 12 28A14 14 0 0 1 30 6z" />
+            <path d="M14 40l2 5 2-5M22 41l2 5 2-5" fill="none" />
+          </svg></span>
+        <h3>Vârcolac</h3><small>Devorador da Lua · Romênia</small>
+        <p>Metade lobo, metade sombra. Na crença antiga, é ele quem morde o céu e tinge a lua de vermelho durante os
+          eclipses.</p>
+      </article>
+      <article class="card rv"><span class="ic"><svg viewBox="0 0 48 48" aria-hidden="true">
+            <path d="M24 6c-9 0-15 6-15 14 0 5 3 8 6 10v6h6v-4h6v4h6v-6c3-2 6-5 6-10 0-8-6-14-15-14z" />
+            <circle cx="18" cy="21" r="3" />
+            <circle cx="30" cy="21" r="3" />
+            <path d="M24 27l-2 4h4z" />
+          </svg></span>
+        <h3>Nosferatu</h3><small>O Impuro · Folclore antigo</small>
+        <p>Pálido, curvado e faminto. Evita a luz como quem foge de um juízo, e traz a peste nos passos silenciosos.</p>
+      </article>
+    </div>
+  </section>
+
+  <div class="rule"></div>
+  <section id="linhagens">
+    <h2 class="rv">As Sete Linhagens</h2>
+    <div class="sub rv">Cortes eternas da noite</div>
+    <div class="grid">
+      <article class="card rv"><span class="ic"><svg viewBox="0 0 48 48" aria-hidden="true">
+            <path d="M6 36L8 14l10 11 6-13 6 13 10-11 2 22z" />
+            <path d="M6 41h36" fill="none" />
+          </svg></span>
+        <h3>Casa Dracul</h3><small>Sangue Real</small>
+        <p>Aristocratas do medo. Comandam pelo olhar e cobram lealdade em séculos.</p>
+      </article>
+      <article class="card rv"><span class="ic"><svg viewBox="0 0 48 48" aria-hidden="true">
+            <path d="M24 9c-6 0-10 4-10 9 0 5 4 8 10 8 6 0 9-3 9-7 0-4-3-6-6-6-3 0-5 2-5 4 0 2 1 3 3 3" />
+            <path d="M24 26v17M24 34c-4-3-8-3-10-1 3 3 7 3 10 1M24 37c4-3 8-3 10-1-3 3-7 3-10 1" fill="none" />
+          </svg></span>
+        <h3>Ordem da Rosa Negra</h3><small>Sedução</small>
+        <p>Mestres do encanto e dos salões. Ninguém percebe a mordida até a manhã seguinte.</p>
+      </article>
+      <article class="card rv"><span class="ic"><svg viewBox="0 0 48 48" aria-hidden="true">
+            <path d="M19 22h10v20H19z" />
+            <path d="M24 5c4 5 5 8 0 11-5-3-4-6 0-11z" />
+            <path d="M24 16v6M14 42h20" fill="none" />
+          </svg></span>
+        <h3>Círculo das Velas</h3><small>Ocultismo</small>
+        <p>Alquimistas do sangue, que tecem rituais antigos à luz de chamas negras.</p>
+      </article>
+      <article class="card rv"><span class="ic"><svg viewBox="0 0 48 48" aria-hidden="true">
+            <path d="M24 3l5 23H19z" />
+            <path d="M13 26h22M24 26v14M20 44h8" fill="none" />
+          </svg></span>
+        <h3>Lâminas do Crepúsculo</h3><small>Caçadores</small>
+        <p>Guerreiros da noite. Lutam contra a própria sede e contra os que a ostentam.</p>
+      </article>
+      <article class="card rv"><span class="ic"><svg viewBox="0 0 48 48" aria-hidden="true">
+            <path d="M24 24l10 10-10 10-10-10z" fill="none" />
+            <path d="M24 4v40M4 24h40M9 9l30 30M39 9L9 39" fill="none" />
+            <path d="M24 12l12 12-12 12-12-12z" />
+          </svg></span>
+        <h3>Clã dos Catacumbas</h3><small>Esquecidos</small>
+        <p>Moradores do subsolo. Conhecem cada túnel, cada tumba e cada segredo enterrado.</p>
+      </article>
+    </div>
+  </section>
+
+  <div class="rule"></div>
+  <section id="rituais">
+    <h2 class="rv">Rituais de Proteção</h2>
+    <div class="sub rv">Para sobreviver até o amanhecer</div>
+    <ol class="ritual">
+      <li class="rv"><b>Alho na porta.</b> Pendure tranças de alho nas janelas e na soleira. O cheiro mantém o strigoi
+        do lado de fora.</li>
+      <li class="rv"><b>Cruz e água benta.</b> A fé queima onde a sombra toca. Mantenha-as ao alcance da cama.</li>
+      <li class="rv"><b>Estaca de espinheiro.</b> Só o espinheiro prende o morto à cova. O golpe deve ser único e no
+        coração.</li>
+      <li class="rv"><b>Aguarde o sol.</b> A luz do dia é o único juiz que nenhum vampiro engana. Resista até a primeira
+        claridade.</li>
+    </ol>
+  </section>
+
+  <div class="rule"></div>
+  <section id="pacto">
+    <h2 class="rv">O Pacto</h2>
+    <div class="sub rv">A noite o aguarda</div>
+    <p class="rv">Toda eternidade tem um preço. Se atravessou os portões até aqui, talvez já ouça o chamado. Ofereça seu
+      nome à escuridão e veja o que ela responde.</p>
+    <button class="btn rv" id="pact">Selar o pacto</button>
+    <div id="msg" aria-live="polite"></div>
+  </section>
+  <section id="alvorada">
+    <h2 class="rv">Alvorada</h2>
+    <div class="sub rv">A noite chega ao fim</div>
+    <p class="rv">O céu sangra em dourado sobre os Cárpatos. Os mortos se recolhem, as sombras encolhem e o castelo vira
+      pedra silenciosa. Você sobreviveu a esta noite. A próxima já está esperando.</p>
+    <a class="btn rv" href="#hero">Voltar à escuridão</a>
+    <div class="sun"></div>
+  </section>
+  <footer>© MMXXVI · SANGUIS NOCTIS · FEITO À LUZ DE VELAS</footer>
+
+  <script src="js/scripts.js"></script>
+</body>
+
+</html>
